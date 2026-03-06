@@ -1,0 +1,190 @@
+body {
+    background: linear-gradient(135deg, #ECF9F3, #F9FFFC);
+}
+
+.brand-name {
+    color: #54BD95;
+}
+
+.btn-sign-up {
+    background-color: #54BD95;
+    color: white;
+}
+
+.btn-login {
+    border: none;
+
+}
+
+.trial-btn {
+    background-color: #54BD95;
+    color: white;
+}
+
+.title {
+    font-size: 48px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.text {
+    color: #616161;
+    max-width: 420px;
+    margin-top: 30px;
+}
+
+.last-logo {
+    background-color: #6a6969;
+}
+
+.companies {
+    margin-top: 80px;
+    text-align: center;
+}
+
+.companies h5 {
+    font-weight: 600;
+    margin-bottom: 30px;
+}
+
+.company-logo-img {
+    opacity: 0.6;
+    max-height: 20px;
+}
+
+.notion-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.notion-text {
+    display: inline-block;
+    font-size: 18px;
+    transform: translateY(-2px);
+    /* 👈 sirf text upar */
+}
+
+.support-section {
+    background-color: #f9f8fe;
+}
+
+.icon {
+    background-color: white;
+    padding: 2px;
+    width: 30px;
+    height: 30px;
+    border-radius: 3px;
+
+}
+
+.start-btn {
+    background-color: #54BD95;
+    color: white;
+}
+
+.bill-btn {
+    background-color: #54BD95;
+    color: white;
+}
+
+.choose-button {
+    background-color: white;
+    color: black;
+
+}
+
+.choose-button {
+    background-color: white;
+    /* light background */
+    padding: 8px 10px;
+    border-radius: 10px;
+    display: inline-flex;
+}
+
+.sign-up-free {
+    color: #54BD95;
+    background-color: white;
+    font-weight: 500;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    padding: 10px;
+}
+
+.ul-item {
+    background-color: #F9FAFB;
+    padding: 20px 15px;
+    border-radius: 10px;
+}
+
+.plan-card {
+    background: #ffffff;
+    border-radius: 20px;
+    padding: 42px 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.plan-active {
+    background: #54BD95;
+    transform: translateY(-10px);
+}
+
+.ul-item-pro {
+    background-color: white;
+    padding: 20px 15px;
+    border-radius: 10px;
+}
+
+.pro-btn {
+    color: white;
+    border-radius: 10px;
+    background-color: #60cea4;
+}
+
+.plan-card-2 {
+    border-radius: 20px;
+    padding: 30px 25px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.go-to-pro {
+    background-color: #54BD95;
+    color: white;
+    font-weight: 500;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+    padding: 10px;
+}
+
+.footer-section {
+    background-color: #161C28;
+    color: white;
+}
+
+.btn-green {
+    background-color: #54d399;
+    color: white;
+    border: none;
+    padding: 12px;
+}
+
+.left-section {
+    background-color: #1b212d;
+}
+
+.footer-link {
+    color: #94a3b8;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.choose-button {
+    width: 100% !important; 
+    max-width: 400px;      
+    margin-bottom: 20px;
+}
+
+
+@media (min-width: 992px) {
+    .choose-button {
+        width: 25% !important; 
+    }
+}
